@@ -1,3 +1,5 @@
+##Demo Sheet : https://docs.google.com/spreadsheets/d/1UMGbVJSuev8Qqblp1Z7Ww8WTPL68lES1Q4Rvg808W2w/edit?usp=sharing
+
 # 3SVK Week 1 — B2B Lead Enrichment & Verification Funnel (workflow.gs)
 
 Google Apps Script module that cleans, deduplicates, scores and routes synthetic B2B leads.
